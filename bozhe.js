@@ -1,6 +1,7 @@
 function getRandomInt(min,max) {
     return Math.floor(Math.random()*(max - min +1)) +min;
 }
+
 function checkProbabilityTheory(count) {
     if (!count || count <= 0) {
         console.log("Число больше 0");
@@ -24,6 +25,6 @@ const oddPercent = (oddCount / count) * 100;
 console.log("Количество сгенерированных чисел: " + count);
 console.log("Парные числа:" + evenCount);
 console.log("Непарные:" + oddCount);
-console.log(Процент парных к непарным:${evenPercent}% /${oddPercent}%);
+console.log(`Процент парных к непарным:${evenPercent}% /${oddPercent}%`);
 }
 checkProbabilityTheory(1000);
